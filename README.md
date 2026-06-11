@@ -1,21 +1,24 @@
-# Kiilu
+# Kiilu Ndeti
 
 Software Engineer focused on backend, infrastructure, and distributed systems.
 
-## Current Projects
+## Interests
 
-- Realtime Messaging Platform (nonstop)
+- Messaging systems
+- Distributed systems
+- Database infrastructure
+- Reliability engineering
 
-## Primary Technologies
+## Projects
 
-- Go
-- PostgreSQL
-- MariaDB
-- NATS JetStream
-- Linux
+- Telemetry Gateway (complete)
+- Realtime Messaging Platform (ongoing)
+- Workflow Engine
+- Raft KV Store
 
-## Canonical Repositories
+## Repository Hosting
 
-Development occurs on Codeberg. GitHub repositories are public mirrors.
+The canonical versions of my projects are hosted on Codeberg.
+GitHub repositories are maintained as public mirrors for discoverability.
 
-https://codeberg.org/kiilu
+👉 https://codeberg.org/kiilu
