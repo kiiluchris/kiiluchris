@@ -1,24 +1,4 @@
-# Kiilu Ndeti
+# Chris Kiilu Ndeti
 
-Software Engineer focused on backend, infrastructure, and distributed systems.
+Software engineer exploring infrastructure and distributed systems: reliability, networking, storage, and the messy edges of failure. Mostly Go and Rust.
 
-## Interests
-
-- Messaging systems
-- Distributed systems
-- Database infrastructure
-- Reliability engineering
-
-## Projects
-
-- Telemetry Gateway (complete)
-- Realtime Messaging Platform (ongoing)
-- Workflow Engine
-- Raft KV Store
-
-## Repository Hosting
-
-The canonical versions of my projects are hosted on Codeberg.
-GitHub repositories are maintained as public mirrors for discoverability.
-
-👉 https://codeberg.org/kiilu
